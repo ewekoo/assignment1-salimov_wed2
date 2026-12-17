@@ -1,0 +1,15 @@
+
+{
+  "name": "assignment1-salimov",
+  "version": "1.0.0",
+  "description": "REST API for task management",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "author": "Salimov Yeskendir",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {}
+}
