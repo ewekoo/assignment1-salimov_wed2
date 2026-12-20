@@ -45,7 +45,6 @@ Run all 11 requests in order. The POST test saves taskId for later requests.
 Only the temporary task is deleted. The last four requests expect 400, 400, 404 and 405.
 Change the collection variable baseUrl if you use a different port.
 
-## AI usage
+## AI Usage
 
-OpenAI Codex reviewed the assignment, extended the existing Node.js code, generated sample tasks,
-prepared this README and the Postman collection, and tested the API with local HTTP requests.
+I developed the initial version of the project myself. I used ChatGPT to help me review, correct, and complete the code, as well as test the API and prepare the documentation.
