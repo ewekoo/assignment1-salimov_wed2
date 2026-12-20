@@ -21,4 +21,18 @@ function sendError(res, status, message, details) {
     sendJson(res, status, { error });
 }
 
-module.exports = { sendJson, sendError };
+
+async function parseBody(req) {
+    req.setEncoding('utf8');
+    let raw = '';
+    for await (const chunk of req) raw += chunk;
+    try {
+        const value = JSON.parse(raw);
+        if (value && typeof value === 'object' && !Array.isArray(value)) return value;
+    } catch (error) {
+        if (!(error instanceof SyntaxError)) throw error;
+    }
+    return null;
+}
+
+module.exports = { sendJson, sendError, parseBody };

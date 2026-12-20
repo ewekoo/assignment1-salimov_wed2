@@ -1,4 +1,3 @@
-
 const { URL } = require('url');
 const { sendJson, sendError } = require('./utils');
 const handlers = require('./handlers');
@@ -36,7 +35,8 @@ async function router(req, res) {
             return handlers.getAllTasks(req, res, url);
         }
 
-        res.setHeader('Allow', 'GET');
+        if (method === 'POST') return handlers.saveTask(req, res);
+        res.setHeader('Allow', 'GET, POST');
         return sendError(res, 405, 'Method Not Allowed');
     }
 
@@ -49,7 +49,9 @@ async function router(req, res) {
             return handlers.getTaskById(req, res, id);
         }
 
-        res.setHeader('Allow', 'GET');
+        if (method === 'PUT' || method === 'PATCH') return handlers.saveTask(req, res, id);
+        if (method === 'DELETE') return handlers.deleteTask(req, res, id);
+        res.setHeader('Allow', 'GET, PUT, PATCH, DELETE');
         return sendError(res, 405, 'Method Not Allowed');
     }
 

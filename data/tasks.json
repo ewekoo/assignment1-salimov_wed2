@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "fb96c55c-a7e5-4d04-849a-069f9aa38bec",
+    "title": "Read the API specification",
+    "status": "done",
+    "dueDate": "2027-01-20",
+    "createdAt": "2026-12-20T18:29:31.248Z",
+    "updatedAt": "2026-12-20T18:29:31.248Z"
+  },
+  {
+    "id": "bc09670a-3eca-4741-8aa8-936205b703fa",
+    "title": "Design the task schema",
+    "status": "done",
+    "dueDate": "2027-01-21",
+    "createdAt": "2026-12-20T18:29:31.248Z",
+    "updatedAt": "2026-12-20T18:29:31.248Z"
+  },
+  {
+    "id": "078c9eca-db7c-433d-820a-f274bb4e27a7",
+    "title": "Test status filtering",
+    "status": "in-progress",
+    "dueDate": "2027-01-22",
+    "createdAt": "2026-12-20T18:29:31.248Z",
+    "updatedAt": "2026-12-20T18:29:31.248Z"
+  },
+  {
+    "id": "0ea8de42-cf84-41c8-b028-5343e28b82a6",
+    "title": "Export the Postman collection",
+    "status": "todo",
+    "dueDate": "2027-01-23",
+    "createdAt": "2026-12-20T18:29:31.248Z",
+    "updatedAt": "2026-12-20T18:29:31.248Z"
+  },
+  {
+    "id": "7c23052a-e785-4e59-bd12-f68e06a6fe2b",
+    "title": "Prepare the demo",
+    "status": "todo",
+    "dueDate": "2027-01-24",
+    "createdAt": "2026-12-20T18:29:31.248Z",
+    "updatedAt": "2026-12-20T18:29:31.248Z"
+  }
+]
